@@ -44,8 +44,8 @@ PROFILE = {
             "company": "DUTA",
             "role": "Data Scientist",
             "type": "Remote • Part-Time",
-            "start": "Mar 2024",
-            "end": "Mar 2026",
+            "start": "July 2024",
+            "end": "Oct 2025",
             "description": (
                 "An upcoming Instagram-like multilingual news aggregation app targeted toward "
                 "users in Telangana and Andhra Pradesh."
