@@ -134,7 +134,7 @@ button { cursor: pointer; }
 .project-card p { color: var(--muted); line-height: 1.7; font-size: 13px; }
 .tag-list { display: flex; flex-wrap: wrap; gap: 7px; margin-top: auto; padding-top: 18px; }
 .tag-list span { padding: 6px 8px; border: 1px solid var(--border); border-radius: 7px; color: #aeb9ca; background: rgba(255,255,255,.025); font-size: 10px; }
-.project-links { margin-top: 22px; }
+.project-links { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 12px 20px; }
 .project-links a { display: inline-flex; align-items: center; gap: 7px; color: #dce4f0; font-size: 12px; font-weight: 700; }
 .project-links a:hover { color: var(--cyan); }
 

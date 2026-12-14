@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { ArrowUpRight, Github, Sparkles } from "lucide-react";
+import { ArrowUpRight, Github, Globe, Sparkles } from "lucide-react";
 
 export default function ProjectCard({ project, index }) {
   return (
@@ -21,6 +21,13 @@ export default function ProjectCard({ project, index }) {
         {project.stack.map((item) => <span key={item}>{item}</span>)}
       </div>
       <div className="project-links">
+        {project.application && (
+          <a href={project.application} target="_blank" rel="noreferrer">
+            <Globe size={16} />
+            {project.application.startsWith("http://127.0.0.1:") ? "Application (local)" : "Application"}
+            <ArrowUpRight size={14} />
+          </a>
+        )}
         {project.github && (
           <a href={project.github} target="_blank" rel="noreferrer">
             <Github size={16} /> GitHub <ArrowUpRight size={14} />

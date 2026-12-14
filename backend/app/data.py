@@ -74,6 +74,7 @@ PROFILE = {
                 "and estimates potential losses for each stock."
             ),
             "stack": ["Python", "LangGraph", "TradingView", "Yahoo Finance", "React", "FastAPI", "AWS EC2"],
+            "application": "https://folio-research.16-170-157-204.sslip.io/",
             "github": "https://github.com/amithvardhan99/folio-research",
         },
         {
@@ -84,6 +85,7 @@ PROFILE = {
                 "can verify answers against the original documents."
             ),
             "stack": ["Python", "FastAPI", "LangChain", "Ollama", "Google Document AI", "Vertex AI", "Firestore"],
+            "application": "http://127.0.0.1:8080/",
             "github": "https://github.com/amithvardhan99/leaf-and-letter",
         },
         {
@@ -95,6 +97,7 @@ PROFILE = {
                 "and early warnings of rising demand."
             ),
             "stack": ["Python", "Pandas", "ARIMA", "Random Forest", "Gradient Boosting", "Exponential Smoothing", "Streamlit"],
+            "application": "https://unaccompanied-alien-children-program.onrender.com/",
             "github": "https://github.com/amithvardhan99/uac-program",
         },
     ],
