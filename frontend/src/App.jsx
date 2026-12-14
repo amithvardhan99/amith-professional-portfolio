@@ -153,7 +153,8 @@ function App() {
                 justifyContent: "center",
                 alignItems: "center",
                 gap: "1.5rem",
-                flexWrap: "wrap",
+                flexDirection: "column",
+                textAlign: "center",
                 width: "100%",
                 gridColumn: "1 / -1",
                 margin: "-2rem auto 3.5rem",
@@ -392,7 +393,7 @@ function App() {
             <SectionHeading
               eyebrow="03 / PROJECTS"
               title="Projects that show the range."
-              description="Applied machine learning, deep learning, agentic AI and intelligent application development."
+              description="AI agents for stock research, document search with RAG and time series forecasting for shelter planning."
             />
 
             <div className="project-grid">

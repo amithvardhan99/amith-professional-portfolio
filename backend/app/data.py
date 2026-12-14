@@ -15,7 +15,7 @@ PROFILE = {
     "metrics": [
         {"value": "10K+", "label": "articles processed", "icon": "data"},
         {"value": "9.8K+", "label": "users reached by recommendations", "icon": "network"},
-        {"value": "95.37%", "label": "fraud model accuracy", "icon": "ai"},
+        {"value": "26%", "label": "lower mean absolute error for care demand", "icon": "ai"},
         {"value": "3", "label": "core applied AI/ML projects", "icon": "code"},
     ],
     "about": [
@@ -67,41 +67,52 @@ PROFILE = {
     ],
     "projects": [
         {
-            "name": "Minutes of Meeting Generation & Email Drafting",
+            "name": "Folio Research - Stock Research Agentic Workflow",
             "summary": (
-                "Agentic AI automation that converts meeting recordings into structured minutes, "
-                "action items, summaries and follow-up email drafts."
+                "Built a tool that uses AI agents to screen stocks on the NSE, NASDAQ and NYSE "
+                "against an investor’s goals and preferences. The report links to price sources "
+                "and estimates potential losses for each stock."
             ),
-            "stack": ["CrewAI", "OpenAI Whisper", "Gmail API", "OAuth 2.0", "Agentic AI"],
-            "github": "https://github.com/amithvardhan99/misc/tree/5653c255d58504e5cca8592dfda3d83878a42322/minutes_meet",
+            "stack": ["Python", "LangGraph", "TradingView", "Yahoo Finance", "React", "FastAPI", "AWS EC2"],
+            "github": "https://github.com/amithvardhan99/folio-research",
         },
         {
-            "name": "Credit Card Fraud Detection",
+            "name": "Leaf & Letter – RAG-Based PDF Chatbot on Google Cloud",
             "summary": (
-                "Comparative fraud-detection study using the European cardholders transaction "
-                "dataset, preprocessing, class-imbalance handling and multiple classification models."
+                "Built a chatbot that answers questions across multiple PDFs. It uses Vertex AI "
+                "embeddings and cosine similarity to find up to five relevant passages so readers "
+                "can verify answers against the original documents."
             ),
-            "stack": ["Python", "EDA", "Logistic Regression", "LDA", "Gaussian Naive Bayes", "scikit-learn"],
-            "github": None,
+            "stack": ["Python", "FastAPI", "LangChain", "Ollama", "Google Document AI", "Vertex AI", "Firestore"],
+            "github": "https://github.com/amithvardhan99/leaf-and-letter",
         },
         {
-            "name": "Brain Tumor Detection Using CNN",
+            "name": "Predictive Forecasting of Care Load & Placement Demand",
             "summary": (
-                "Deep learning system for automated brain tumor classification from MRI images, "
-                "with preprocessing, train/test optimization and hyperparameter tuning."
+                "Compared six models using 1,075 days of government data. Exponential smoothing "
+                "cut mean absolute error by 26% for care demand and 12% for discharges versus "
+                "the baseline. A Streamlit dashboard gives shelter planners 14-day forecasts "
+                "and early warnings of rising demand."
             ),
-            "stack": ["TensorFlow", "CNN", "Image Processing", "MRI", "Deep Learning"],
-            "github": None,
+            "stack": ["Python", "Pandas", "ARIMA", "Random Forest", "Gradient Boosting", "Exponential Smoothing", "Streamlit"],
+            "github": "https://github.com/amithvardhan99/uac-program",
         },
     ],
     "skills": [
-        {"title": "Languages", "items": ["Java", "Python", "SQL"]},
-        {"title": "Libraries", "items": ["NumPy", "Pandas", "Matplotlib", "Seaborn", "scikit-learn", "statsmodels", "TensorFlow >= 2.0", "nltk"]},
-        {"title": "Data & BI Tools", "items": ["Jupyter Notebook", "Microsoft Excel", "Tableau", "IBM Cognos Analytics", "MongoDB", "MySQL"]},
-        {"title": "Data Science Concepts", "items": ["Data Analytics", "Data Management", "Data Visualization", "Data Wrangling", "Data Modeling", "Data Quality", "Machine Learning", "Deep Learning"]},
-        {"title": "AI & NLP", "items": ["Natural Language Processing", "Generative AI", "Large Language Models", "GPT-3.5", "Llama 3", "Multi-Agent Systems", "Multi-Agent Orchestration", "Agentic AI"]},
-        {"title": "AI Engineering", "items": ["CrewAI", "FastAPI", "React", "OpenAI Whisper", "Groq API", "Newsdata.io API", "Gmail API", "RAG", "Vector Databases", "SentenceTransformers"]},
-        {"title": "Integration", "items": ["OAuth 2.0 Authentication", "API Integration", "Google Chrome WebDriver", "Web Scraping", "BeautifulSoup", "Selenium"]},
+        {"title": "Programming Languages", "items": ["Python", "Java", "SQL", "JavaScript"]},
+        {"title": "Libraries", "items": ["NumPy", "Pandas", "Matplotlib", "Seaborn", "scikit-learn", "statsmodels", "TensorFlow", "NLTK", "SentenceTransformers"]},
+        {"title": "AI & Agentic Frameworks", "items": ["LangChain", "LangGraph", "CrewAI"]},
+        {"title": "AI Models", "items": ["GPT-3.5", "GPT-4o", "GPT-4o-mini", "Llama 3", "OpenAI Whisper"]},
+        {"title": "LLM Runtime", "items": ["Ollama"]},
+        {"title": "Web & Application Development", "items": ["FastAPI", "React", "Streamlit"]},
+        {"title": "Cloud Platforms & Services", "items": ["AWS EC2", "Google Cloud Storage", "Google Document AI", "Vertex AI", "Google Compute Engine"]},
+        {"title": "Databases", "items": ["MySQL", "MongoDB", "Google Cloud Firestore"]},
+        {"title": "Web Scraping & Automation", "items": ["BeautifulSoup", "Selenium", "Google Chrome WebDriver"]},
+        {"title": "APIs & Data Sources", "items": ["OpenAI API", "Groq API", "Newsdata.io API", "Inshorts API", "Gmail API", "Yahoo Finance", "TradingView"]},
+        {"title": "Authentication", "items": ["OAuth 2.0"]},
+        {"title": "Deployment & Infrastructure", "items": ["Caddy", "systemd", "Render"]},
+        {"title": "Version Control", "items": ["Git", "GitHub"]},
+        {"title": "Data Analytics & Visualization Tools", "items": ["Jupyter Notebook", "Microsoft Excel", "Tableau", "IBM Cognos Analytics"]},
     ],
     "education": [
         {
